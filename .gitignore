@@ -1,0 +1,50 @@
+node_modules/
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# macOS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# TypeScript
+*.tsbuildinfo
+
+# Coverage
+coverage/
+
+# Misc
+tmp/
+temp/
+
+# OS / local files
+Thumbs.db
+
+# Archives
+*.zip
+*.tar
+*.gz
+*.tgz
+
+# Local test/output artifacts
+*.out
+*.pid
+
+# Python cache just in case
+__pycache__/
+*.pyc
+
+# Local screenshots / exports
+screenshots/
+exports/

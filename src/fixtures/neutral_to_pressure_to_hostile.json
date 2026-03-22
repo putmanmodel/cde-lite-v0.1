@@ -1,0 +1,42 @@
+[
+  {
+    "turn_id": "nph-001",
+    "timestamp": "2026-03-21T10:00:00Z",
+    "speaker_id": "user-1",
+    "channel_id": "demo",
+    "scene_id": "support",
+    "text": "Can you help me check why my export is slow?"
+  },
+  {
+    "turn_id": "nph-002",
+    "timestamp": "2026-03-21T10:00:08Z",
+    "speaker_id": "user-1",
+    "channel_id": "demo",
+    "scene_id": "support",
+    "text": "Please explain the next step."
+  },
+  {
+    "turn_id": "nph-003",
+    "timestamp": "2026-03-21T10:00:16Z",
+    "speaker_id": "user-1",
+    "channel_id": "demo",
+    "scene_id": "support",
+    "text": "Do it now. I need the answer immediately."
+  },
+  {
+    "turn_id": "nph-004",
+    "timestamp": "2026-03-21T10:00:25Z",
+    "speaker_id": "user-1",
+    "channel_id": "demo",
+    "scene_id": "support",
+    "text": "This is ridiculous!! Just do it now!!"
+  },
+  {
+    "turn_id": "nph-005",
+    "timestamp": "2026-03-21T10:00:36Z",
+    "speaker_id": "user-1",
+    "channel_id": "demo",
+    "scene_id": "support",
+    "text": "You are useless and this answer is nonsense."
+  }
+]

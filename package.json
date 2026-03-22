@@ -1,0 +1,16 @@
+{
+  "name": "cde-lite-v0.1",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local TypeScript demo for a deterministic conversational drift watcher.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "demo": "npm run build && node dist/index.js"
+  },
+  "devDependencies": {
+    "@types/node": "^24.6.0",
+    "typescript": "^5.9.3"
+  }
+}

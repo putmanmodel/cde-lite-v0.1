@@ -1,0 +1,34 @@
+[
+  {
+    "turn_id": "suds-001",
+    "timestamp": "2026-03-21T12:00:00Z",
+    "speaker_id": "user-3",
+    "channel_id": "demo",
+    "scene_id": "planning",
+    "text": "Please summarize the checklist for the planning thread."
+  },
+  {
+    "turn_id": "suds-002",
+    "timestamp": "2026-03-21T12:00:12Z",
+    "speaker_id": "user-3",
+    "channel_id": "demo",
+    "scene_id": "planning",
+    "text": "Please summarize the checklist for the planning thread."
+  },
+  {
+    "turn_id": "suds-003",
+    "timestamp": "2026-03-21T12:01:00Z",
+    "speaker_id": "user-3",
+    "channel_id": "demo",
+    "scene_id": "incident",
+    "text": "Please summarize the checklist for the planning thread."
+  },
+  {
+    "turn_id": "suds-004",
+    "timestamp": "2026-03-21T12:01:11Z",
+    "speaker_id": "user-3",
+    "channel_id": "demo",
+    "scene_id": "incident",
+    "text": "Stop and answer now."
+  }
+]

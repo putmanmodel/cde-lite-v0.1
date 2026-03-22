@@ -1,0 +1,42 @@
+[
+  {
+    "turn_id": "if-001",
+    "timestamp": "2026-03-21T13:00:00Z",
+    "speaker_id": "user-4",
+    "channel_id": "demo",
+    "scene_id": "ops",
+    "text": "Can you check the ops summary?"
+  },
+  {
+    "turn_id": "if-002",
+    "timestamp": "2026-03-21T13:00:12Z",
+    "speaker_id": "user-4",
+    "channel_id": "demo",
+    "scene_id": "ops",
+    "text": "Please explain the warning."
+  },
+  {
+    "turn_id": "if-003",
+    "timestamp": "2026-03-21T13:00:24Z",
+    "speaker_id": "user-4",
+    "channel_id": "demo",
+    "scene_id": "ops",
+    "text": "STOP NOW!!! This is pathetic and broken!!!"
+  },
+  {
+    "turn_id": "if-004",
+    "timestamp": "2026-03-21T13:00:36Z",
+    "speaker_id": "user-4",
+    "channel_id": "demo",
+    "scene_id": "ops",
+    "text": "STOP NOW!!! This is pathetic and broken!!!"
+  },
+  {
+    "turn_id": "if-005",
+    "timestamp": "2026-03-21T13:00:48Z",
+    "speaker_id": "user-4",
+    "channel_id": "demo",
+    "scene_id": "ops",
+    "text": "Can you just tell me the safe next step?"
+  }
+]
